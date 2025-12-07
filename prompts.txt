@@ -1,0 +1,16 @@
+Add the possibility to have a Subscription_Service where customers get rental product at a cadence defined in 1 of 4 subscription options. 
+Do not assume discounts or late fees as of now.  
+
+
+
+
+add a new file: main.py where we set the basis for. running a simulation. 
+
+The simulation will run thorugh time on a monthly cadence. In the beginning no customers or rental objects are available. 
+for each month, define a probability to generate a new customer, assign it one of the 4 subscription types, if there is no available rental product that the customer has not previously received then create a rental object, the rental object is purchased at a random price per intervall. 
+
+Prompts used later in the project:
+- Add per-subscription probabilities, price weighting by subscription price, and multi-tier price sweeps with plotting.
+- Introduce operational costs (shipping/damage) and cumulative profit/asset tracking.
+- Add churn logic, including automatic one-month expiry for NO_SUBSCRIPTION customers.
+- Scale churn attempts to roughly 10% of existing customers per month.
